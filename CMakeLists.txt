@@ -6,3 +6,4 @@ set(CMAKE_CXX_STANDARD_REQUIRED True)
 
 add_executable(abstract-factory abstract_factory/main.cpp)
 add_executable(builder builder/main.cpp builder/locale.cpp)
+add_executable(factory-method factory_method/main.cpp)
