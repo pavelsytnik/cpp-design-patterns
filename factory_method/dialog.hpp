@@ -1,5 +1,5 @@
-#ifndef DIALOG_HPP_
-#define DIALOG_HPP_
+#ifndef dialog_hpp_
+#define dialog_hpp_
 
 #include "button.hpp"
 
@@ -14,4 +14,4 @@ public:
     virtual std::unique_ptr<Button> createButton() = 0;
 };
 
-#endif // DIALOG_HPP_
+#endif // dialog_hpp_

@@ -1,10 +1,11 @@
-#ifndef BUTTON_HPP_
-#define BUTTON_HPP_
+#ifndef button_hpp_
+#define button_hpp_
 
 class Button {
 public:
+    virtual ~Button() = 0;
     virtual void render() = 0;
     virtual void onClick() = 0;
 };
 
-#endif // BUTTON_HPP_
+#endif // button_hpp_

@@ -1,5 +1,5 @@
-#ifndef WINDOWS_DIALOG_HPP_
-#define WINDOWS_DIALOG_HPP_
+#ifndef windows_dialog_hpp_
+#define windows_dialog_hpp_
 
 #include "dialog.hpp"
 #include "windows_button.hpp"
@@ -11,4 +11,4 @@ public:
     };
 };
 
-#endif // WINDOWS_DIALOG_HPP_
+#endif // windows_dialog_hpp_

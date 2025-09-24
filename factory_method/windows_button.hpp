@@ -1,5 +1,5 @@
-#ifndef WINDOWS_BUTTON_HPP_
-#define WINDOWS_BUTTON_HPP_
+#ifndef windows_button_hpp_
+#define windows_button_hpp_
 
 #include "button.hpp"
 
@@ -18,4 +18,4 @@ public:
     }
 };
 
-#endif // WINDOWS_BUTTON_HPP_
+#endif // windows_button_hpp_

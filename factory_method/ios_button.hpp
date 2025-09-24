@@ -1,5 +1,5 @@
-#ifndef IOS_BUTTON_HPP_
-#define IOS_BUTTON_HPP_
+#ifndef ios_button_hpp_
+#define ios_button_hpp_
 
 #include "button.hpp"
 
@@ -18,4 +18,4 @@ public:
     }
 };
 
-#endif // IOS_BUTTON_HPP_
+#endif // ios_button_hpp_

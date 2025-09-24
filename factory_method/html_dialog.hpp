@@ -1,5 +1,5 @@
-#ifndef HTML_DIALOG_HPP_
-#define HTML_DIALOG_HPP_
+#ifndef html_dialog_hpp_
+#define html_dialog_hpp_
 
 #include "dialog.hpp"
 #include "html_button.hpp"
@@ -11,4 +11,4 @@ public:
     };
 };
 
-#endif // HTML_DIALOG_HPP_
+#endif // html_dialog_hpp_

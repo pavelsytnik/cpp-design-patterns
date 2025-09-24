@@ -1,5 +1,5 @@
-#ifndef DIALOG_TEMPLATE_HPP_
-#define DIALOG_TEMPLATE_HPP_
+#ifndef dialog_template_hpp_
+#define dialog_template_hpp_
 
 #include "dialog.hpp"
 
@@ -11,4 +11,4 @@ public:
     };
 };
 
-#endif // DIALOG_TEMPLATE_HPP_
+#endif // dialog_template_hpp_

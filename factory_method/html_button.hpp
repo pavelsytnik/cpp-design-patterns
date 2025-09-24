@@ -1,5 +1,5 @@
-#ifndef HTML_BUTTON_HPP_
-#define HTML_BUTTON_HPP_
+#ifndef html_button_hpp_
+#define html_button_hpp_
 
 #include "button.hpp"
 
@@ -15,4 +15,4 @@ public:
     }
 };
 
-#endif // HTML_BUTTON_HPP_
+#endif // html_button_hpp_
