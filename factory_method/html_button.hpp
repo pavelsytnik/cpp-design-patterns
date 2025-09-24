@@ -6,10 +6,12 @@
 #include <iostream>
 
 class HtmlButton : public Button {
+
 public:
     void render() override {
         std::cout << "<button>HTML Button</button>\n";
     }
+
     void onClick() override {
         std::cout << "HTML button has been clicked!\n";
     }

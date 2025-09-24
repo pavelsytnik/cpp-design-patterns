@@ -6,6 +6,7 @@
 #include <iostream>
 
 class IosButton : public Button {
+
 public:
     void render() override {
         std::cout
@@ -13,6 +14,7 @@ public:
             << "*  iOS Button   *\n"
             << "* * * * * * * * *\n";
     }
+
     void onClick() override {
         std::cout << "iOS button has been clicked!\n";
     }

@@ -8,10 +8,18 @@
 
 int main() {
     std::unique_ptr<Dialog> dialog;
+
     dialog = std::make_unique<HtmlDialog>();
     dialog->renderWindow();
+    dialog->click();
+
     dialog = std::make_unique<WindowsDialog>();
     dialog->renderWindow();
+    dialog->click();
+
     dialog = std::make_unique<DialogFor<IosButton>>();
     dialog->renderWindow();
+    dialog->click();
+
+    return 0;
 }

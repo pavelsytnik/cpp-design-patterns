@@ -5,7 +5,7 @@
 
 template <typename TButton>
 class DialogFor : public Dialog {
-public:
+protected:
     std::unique_ptr<Button> createButton() override {
         return std::make_unique<TButton>();
     };

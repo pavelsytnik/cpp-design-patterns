@@ -3,7 +3,7 @@
 
 class Button {
 public:
-    virtual ~Button() = 0;
+    virtual ~Button() = default;
     virtual void render() = 0;
     virtual void onClick() = 0;
 };

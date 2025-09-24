@@ -5,7 +5,7 @@
 #include "windows_button.hpp"
 
 class WindowsDialog : public Dialog {
-public:
+protected:
     std::unique_ptr<Button> createButton() override {
         return std::make_unique<WindowsButton>();
     };

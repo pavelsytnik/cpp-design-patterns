@@ -6,6 +6,7 @@
 #include <iostream>
 
 class WindowsButton : public Button {
+
 public:
     void render() override {
         std::cout
@@ -13,6 +14,7 @@ public:
             << "| Windows Button |\n"
             << "+----------------+\n";
     }
+
     void onClick() override {
         std::cout << "Windows button has been clicked!\n";
     }
