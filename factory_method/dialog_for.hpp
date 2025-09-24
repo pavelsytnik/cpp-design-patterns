@@ -1,14 +1,14 @@
-#ifndef dialog_template_hpp_
-#define dialog_template_hpp_
+#ifndef dialog_for_hpp_
+#define dialog_for_hpp_
 
 #include "dialog.hpp"
 
 template <typename TButton>
-class DialogTemplate : public Dialog {
+class DialogFor : public Dialog {
 public:
     std::unique_ptr<Button> createButton() override {
         return std::make_unique<TButton>();
     };
 };
 
-#endif // dialog_template_hpp_
+#endif // dialog_for_hpp_

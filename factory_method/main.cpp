@@ -1,5 +1,5 @@
 #include "dialog.hpp"
-#include "dialog_template.hpp"
+#include "dialog_for.hpp"
 #include "html_dialog.hpp"
 #include "ios_button.hpp"
 #include "windows_dialog.hpp"
@@ -12,6 +12,6 @@ int main() {
     dialog->renderWindow();
     dialog = std::make_unique<WindowsDialog>();
     dialog->renderWindow();
-    dialog = std::make_unique<DialogTemplate<IosButton>>();
+    dialog = std::make_unique<DialogFor<IosButton>>();
     dialog->renderWindow();
 }
