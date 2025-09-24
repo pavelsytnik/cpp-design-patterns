@@ -1,8 +1,9 @@
 #ifndef database_factory_hpp_
 #define database_factory_hpp_
 
+#include "database.hpp"
+
 #include <memory>
-#include "./database.hpp"
 
 class DatabaseFactory {
 public:

@@ -1,8 +1,8 @@
-#include <memory>
+#include "database_factory.hpp"
+#include "mysql_database_factory.hpp"
+#include "postgres_database_factory.hpp"
 
-#include "./database_factory.hpp"
-#include "./mysql_database_factory.hpp"
-#include "./postgres_database_factory.hpp"
+#include <memory>
 
 static void executeFactory(DatabaseFactory& factory) {
     auto connection = factory.createConnection();

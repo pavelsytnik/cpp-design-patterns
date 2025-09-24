@@ -1,7 +1,6 @@
 #ifndef HTML_DIALOG_HPP_
 #define HTML_DIALOG_HPP_
 
-#include <memory>
 #include "dialog.hpp"
 #include "html_button.hpp"
 

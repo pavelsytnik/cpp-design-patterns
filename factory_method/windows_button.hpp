@@ -1,8 +1,9 @@
 #ifndef WINDOWS_BUTTON_HPP_
 #define WINDOWS_BUTTON_HPP_
 
-#include <iostream>
 #include "button.hpp"
+
+#include <iostream>
 
 class WindowsButton : public Button {
 public:

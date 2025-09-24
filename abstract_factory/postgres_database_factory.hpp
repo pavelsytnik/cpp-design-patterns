@@ -1,8 +1,8 @@
 #ifndef postgres_database_factory_hpp_
 #define postgres_database_factory_hpp_
 
-#include "./database_factory.hpp"
-#include "./postgres_database.hpp"
+#include "database_factory.hpp"
+#include "postgres_database.hpp"
 
 class PostgresDatabaseFactory : public DatabaseFactory {
 public:

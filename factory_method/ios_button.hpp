@@ -1,8 +1,9 @@
 #ifndef IOS_BUTTON_HPP_
 #define IOS_BUTTON_HPP_
 
-#include <iostream>
 #include "button.hpp"
+
+#include <iostream>
 
 class IosButton : public Button {
 public:

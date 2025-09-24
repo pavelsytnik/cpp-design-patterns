@@ -1,8 +1,9 @@
 #ifndef DIALOG_HPP_
 #define DIALOG_HPP_
 
-#include <memory>
 #include "button.hpp"
+
+#include <memory>
 
 class Dialog {
 public:

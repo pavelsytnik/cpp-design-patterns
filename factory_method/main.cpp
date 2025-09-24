@@ -1,9 +1,10 @@
-#include <memory>
 #include "dialog.hpp"
-#include "html_dialog.hpp"
-#include "windows_dialog.hpp"
 #include "dialog_template.hpp"
+#include "html_dialog.hpp"
 #include "ios_button.hpp"
+#include "windows_dialog.hpp"
+
+#include <memory>
 
 int main() {
     std::unique_ptr<Dialog> dialog;

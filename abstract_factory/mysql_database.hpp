@@ -1,8 +1,9 @@
 #ifndef mysql_database_hpp_
 #define mysql_database_hpp_
 
+#include "database.hpp"
+
 #include <iostream>
-#include "./database.hpp"
 
 class MySQLConnection : public Connection {
 public:

@@ -1,8 +1,8 @@
 #ifndef mysql_database_factory_hpp_
 #define mysql_database_factory_hpp_
 
-#include "./database_factory.hpp"
-#include "./mysql_database.hpp"
+#include "database_factory.hpp"
+#include "mysql_database.hpp"
 
 class MySQLDatabaseFactory : public DatabaseFactory {
 public:

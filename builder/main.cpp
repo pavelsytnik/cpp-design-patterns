@@ -1,6 +1,7 @@
+#include "locale.hpp"
+
 #include <iostream>
 #include <string_view>
-#include "./locale.hpp"
 
 int main() {
     auto uaLocale = Locale::Builder()

@@ -1,7 +1,6 @@
 #ifndef DIALOG_TEMPLATE_HPP_
 #define DIALOG_TEMPLATE_HPP_
 
-#include <memory>
 #include "dialog.hpp"
 
 template <typename TButton>

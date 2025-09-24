@@ -1,8 +1,9 @@
 #ifndef postgres_database_hpp_
 #define postgres_database_hpp_
 
+#include "database.hpp"
+
 #include <iostream>
-#include "./database.hpp"
 
 class PostgresConnection : public Connection {
 public:

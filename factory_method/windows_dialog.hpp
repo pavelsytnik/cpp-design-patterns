@@ -1,7 +1,6 @@
 #ifndef WINDOWS_DIALOG_HPP_
 #define WINDOWS_DIALOG_HPP_
 
-#include <memory>
 #include "dialog.hpp"
 #include "windows_button.hpp"
 

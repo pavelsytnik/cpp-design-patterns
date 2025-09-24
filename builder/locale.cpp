@@ -1,5 +1,6 @@
+#include "locale.hpp"
+
 #include <utility>
-#include "./locale.hpp"
 
 const std::string& Locale::getLanguage() const {
     return m_language;

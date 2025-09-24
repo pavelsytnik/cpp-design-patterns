@@ -1,8 +1,9 @@
 #ifndef HTML_BUTTON_HPP_
 #define HTML_BUTTON_HPP_
 
-#include <iostream>
 #include "button.hpp"
+
+#include <iostream>
 
 class HtmlButton : public Button {
 public:
