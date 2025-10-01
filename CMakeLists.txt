@@ -8,5 +8,11 @@ add_executable(abstract-factory abstract_factory/main.cpp)
 add_executable(builder builder/main.cpp builder/locale.cpp)
 add_executable(crtp crtp/main.cpp)
 add_executable(factory-method factory_method/main.cpp)
-add_executable(prototype prototype/main.cpp)
+add_executable(prototype-1 prototype/example1/main.cpp)
+add_executable(prototype-2
+    prototype/example2/contract.cpp
+    prototype/example2/document_manager.cpp
+    prototype/example2/main.cpp
+    prototype/example2/resume.cpp
+)
 add_executable(singleton singleton/main.cpp)
