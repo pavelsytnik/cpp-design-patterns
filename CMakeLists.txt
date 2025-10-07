@@ -6,6 +6,13 @@ set(CMAKE_CXX_STANDARD_REQUIRED True)
 
 add_executable(abstract-factory abstract_factory/main.cpp)
 add_executable(adapter adapter/main.cpp)
+add_executable(bridge
+    bridge/main.cpp
+    bridge/window.cpp
+    bridge/window_impl.cpp
+    bridge/unix/window_impl_x11.cpp
+    bridge/windows/window_impl_win32.cpp
+)
 add_executable(builder builder/main.cpp builder/locale.cpp)
 add_executable(crtp crtp/main.cpp)
 add_executable(factory-method factory_method/main.cpp)
