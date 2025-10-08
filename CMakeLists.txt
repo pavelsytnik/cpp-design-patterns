@@ -14,6 +14,7 @@ add_executable(bridge
     bridge/windows/window_impl_win32.cpp
 )
 add_executable(builder builder/main.cpp builder/locale.cpp)
+add_executable(composite composite/main.cpp)
 add_executable(crtp crtp/main.cpp)
 add_executable(factory-method factory_method/main.cpp)
 add_executable(prototype-1 prototype/example1/main.cpp)
