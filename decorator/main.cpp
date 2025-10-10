@@ -20,7 +20,7 @@ int main() {
                         std::make_unique<EmailServiceThreadSafetyDecorator>(
                             std::make_unique<MockEmailService>()
                         )
-                    )
+                    ), 6
                 )
             )
         );
