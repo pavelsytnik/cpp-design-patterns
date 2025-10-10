@@ -13,7 +13,8 @@
 class EmailServiceBuilder {
 
 public:
-    EmailServiceBuilder(std::unique_ptr<EmailService> service);
+    template <typename T>
+    static EmailServiceBuilder of();
 
     std::unique_ptr<EmailService> build();
 
@@ -23,8 +24,15 @@ public:
     EmailServiceBuilder& synchronize();
 
 private:
+    explicit EmailServiceBuilder(std::unique_ptr<EmailService> service);
+
     std::unique_ptr<EmailService> m_service;
 };
+
+template <typename T>
+EmailServiceBuilder EmailServiceBuilder::of() {
+    return EmailServiceBuilder{std::make_unique<T>()};
+}
 
 inline EmailServiceBuilder::EmailServiceBuilder(
     std::unique_ptr<EmailService> service

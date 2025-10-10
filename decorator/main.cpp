@@ -8,9 +8,14 @@ int main() {
 
     std::setlocale(LC_ALL, "en_US.UTF-8");
 
-    auto emailService = EmailServiceBuilder(
-        std::make_unique<MockEmailService>()
-    ).synchronize().log().retry(6).log().cache().build();
+    auto emailService = EmailServiceBuilder
+        ::of<MockEmailService>()
+        .synchronize()
+        .log()
+        .retry(6)
+        .log()
+        .cache()
+        .build();
 
     emailService->sendEmail(
         "Pablo S\xC3\xADtnik",
